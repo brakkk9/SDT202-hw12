@@ -1,0 +1,10 @@
+SDT 150: Calculus for Engineers
+SDT 250: Discrete Mathematical Structures
+SDT 151: Calculus for Engineers II
+SDT 105: Computer Systems Fundamentals and Assembly Language
+SDT 100: Principles of Programming
+SDT 305: Principles of Database Management
+SDT 201: Introduction to Programming Languages
+SDT 212: AI in Software Engineering
+SDT 208: Fundamentals of Backend Development with AI
+SDT 202: Design and Analysis of Data Structures and Algorithms
